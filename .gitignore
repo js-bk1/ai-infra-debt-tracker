@@ -1,0 +1,17 @@
+# Python environment and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local settings and secrets
+.env
+.env.*
+.claude/settings.local.json
+.vscode/
+.idea/
+.DS_Store
+
+# Downloaded SEC documents (public, regenerable with the scripts)
+cache/
+sources/
